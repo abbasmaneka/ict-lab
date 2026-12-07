@@ -1,0 +1,715 @@
+{
+  "exportedAt": "2026-12-07T15:34:50.470Z",
+  "courseTitle": "PF (C) - Lab",
+  "semesterLabel": "Current Semester",
+  "students": [
+    {
+      "id": "stu-02",
+      "name": "Abdullah Farooq Butt",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-03",
+      "name": "Abdullah Khalid",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-01",
+      "name": "Abdul Qadeer",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-04",
+      "name": "Adil Nazir",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-05",
+      "name": "Aemal Nasir",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-mxag1jsb-p8odp",
+      "name": "Ali Abbas Saqib",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T13:23:55.127Z"
+    },
+    {
+      "id": "stu-06",
+      "name": "Alisha Fatima",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-07",
+      "name": "Aliya Imran",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-08",
+      "name": "Anas Ikram",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-09",
+      "name": "Ayesha Suhail",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-10",
+      "name": "Fazal Ur Rehman",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-11",
+      "name": "Fehmida Hussain",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-12",
+      "name": "Hafsa Saif",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-13",
+      "name": "Hashim Ali Imran",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-14",
+      "name": "Hassan Rauf",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-15",
+      "name": "Ibrar Ahmed",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-16",
+      "name": "Javeria Bibi",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-17",
+      "name": "Khalid",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-18",
+      "name": "Maham Zafar",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-19",
+      "name": "Maliha Farman",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-20",
+      "name": "Manal Khan",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-21",
+      "name": "Memona Shafaqat",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-22",
+      "name": "Mirwise Khan",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-23",
+      "name": "Mubarrah Shehzadi",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-24",
+      "name": "Muhammad Abdullah",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-25",
+      "name": "Muhammad Ahmad Ali",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-26",
+      "name": "Muhammad Bilal",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-27",
+      "name": "Muhammad Faheem Haid...",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-28",
+      "name": "Muhammad Gunj Haris",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-29",
+      "name": "Muhammad Ibrahim Khan",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-30",
+      "name": "Muhammad Moosa",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-31",
+      "name": "Muhammad Muneeb Tahir",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-32",
+      "name": "Muhammad Mustaqeem ...",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-33",
+      "name": "Muhammad Noman Wat...",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-34",
+      "name": "Muhammad Sadiq",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-35",
+      "name": "Muhammad Usman",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-36",
+      "name": "Muhammad Waqas",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-37",
+      "name": "Muzamil Ahmed",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-38",
+      "name": "Nafeh Umer",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-39",
+      "name": "Rabia Waheed",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-40",
+      "name": "Rao Muhammad Ali Suhail",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-41",
+      "name": "Sadam Hussain",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-42",
+      "name": "Shafay Abdul Rehman",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    },
+    {
+      "id": "stu-43",
+      "name": "Syed Ashar Masood",
+      "section": "PF (C) - Lab",
+      "enrolled": true,
+      "addedAt": "2026-12-05T09:31:35.620Z"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "pair-mxc9azqb-2s056",
+      "student1Id": "stu-29",
+      "student2Id": "stu-05",
+      "submittedById": "stu-29",
+      "projectTitle": "students grade management",
+      "projectCategory": "Console Application",
+      "projectIdea": "Student Grade Management System: enter marks for several students, then calculate average, grade (A/B/C) and highest/lowest. Teachers usually like this one.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-07T02:44:05.785Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-07T02:44:05.785Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T19:50:50.755Z",
+      "updatedAt": "2026-12-07T02:44:05.785Z"
+    },
+    {
+      "id": "pair-mxc8nzn6-1z5md",
+      "student1Id": "stu-30",
+      "student2Id": "stu-27",
+      "submittedById": "stu-30",
+      "projectTitle": "BNU Cafeteria Management System",
+      "projectCategory": "Console Application",
+      "projectIdea": "A C++ based console application designed to manage the daily operations of a university cafeteria. It allows users to view food menus, place orders, manage food items and stock, calculate bills and apply student discounts. The system aims to make cafeteria operations more efficient, organized, and user-friendly using basic C++ programming concepts.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-07T02:44:25.822Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-07T02:44:25.822Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T19:32:57.554Z",
+      "updatedAt": "2026-12-07T02:44:25.822Z"
+    },
+    {
+      "id": "pair-mxc7j4jp-wzjpr",
+      "student1Id": "stu-06",
+      "student2Id": "stu-mxag1jsb-p8odp",
+      "submittedById": "stu-06",
+      "projectTitle": "Cinema Ticket Reservation System",
+      "projectCategory": "Console Application",
+      "projectIdea": "A C++ program that allows users to view movies, select seats, book and cancel tickets, and calculate ticket prices.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T19:04:05.632Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T19:04:05.632Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T19:01:11.012Z",
+      "updatedAt": "2026-12-06T19:04:05.632Z"
+    },
+    {
+      "id": "pair-mxc0a8dw-l2g3q",
+      "student1Id": "stu-39",
+      "student2Id": "stu-36",
+      "submittedById": "stu-39",
+      "projectTitle": "Pet Adoption System",
+      "projectCategory": "Console Application",
+      "projectIdea": "A simple C++ program that allows users to view available pets, search for their favorite pets, and adopt them.The project will use basic C++ concepts",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T15:50:38.051Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T15:50:38.051Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T15:38:18.764Z",
+      "updatedAt": "2026-12-06T15:50:38.051Z"
+    },
+    {
+      "id": "pair-mxc04sir-f2cfa",
+      "student1Id": "stu-32",
+      "student2Id": "stu-10",
+      "submittedById": "stu-32",
+      "projectTitle": "Hotel Management system",
+      "projectCategory": "Console Application",
+      "projectIdea": "Hotel Management System using C++. It will help manage everyday hotel tasks such as registering customers, booking rooms, checking room availability, managing check-in and check-out, and calculating bills. We aim to make hotel operations easier through a simple menu-driven program using basic C++ concepts.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T15:50:57.828Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T15:50:57.828Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T15:34:04.924Z",
+      "updatedAt": "2026-12-06T15:50:57.828Z"
+    },
+    {
+      "id": "pair-mxc00036-ioh7n",
+      "student1Id": "stu-38",
+      "student2Id": "stu-08",
+      "submittedById": "stu-38",
+      "projectTitle": "Biometric Attendance System",
+      "projectCategory": "Console Application",
+      "projectIdea": "Simulate fingerprint verification \nMark attendance \nDisplay attendance records \ncalculate attendance percentage",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T15:31:29.194Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T15:31:29.194Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T15:30:21.452Z",
+      "updatedAt": "2026-12-06T15:31:29.194Z"
+    },
+    {
+      "id": "pair-mxby693r-ci4ii",
+      "student1Id": "stu-07",
+      "student2Id": "stu-21",
+      "submittedById": "stu-07",
+      "projectTitle": "Lost and find thing via coding",
+      "projectCategory": "Console Application",
+      "projectIdea": "A smart system where students can report lost items and search the item found in institute .",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T14:59:19.366Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T14:59:19.366Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T14:39:13.841Z",
+      "updatedAt": "2026-12-06T14:59:19.366Z"
+    },
+    {
+      "id": "pair-mxby2rz1-qdpc7",
+      "student1Id": "stu-23",
+      "student2Id": "stu-11",
+      "submittedById": "stu-23",
+      "projectTitle": "Cities problems that solve urgently",
+      "projectCategory": "Console Application",
+      "projectIdea": "The project is about identifying a city problems and check which is the problem that has to be treated urgently rather than every problem.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T14:59:40.052Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T14:59:40.052Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T14:36:31.675Z",
+      "updatedAt": "2026-12-06T14:59:40.052Z"
+    },
+    {
+      "id": "pair-mxbxxcqw-4pt9b",
+      "student1Id": "stu-18",
+      "student2Id": "stu-16",
+      "submittedById": "stu-18",
+      "projectTitle": "Travel agency management system",
+      "projectCategory": "Console Application",
+      "projectIdea": "Our project idea about Travel agency management system in c++program",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T14:59:52.878Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T14:59:52.878Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T14:32:18.656Z",
+      "updatedAt": "2026-12-06T14:59:52.878Z"
+    },
+    {
+      "id": "pair-mxbwyw8k-ke30f",
+      "student1Id": "stu-41",
+      "student2Id": "stu-01",
+      "submittedById": "stu-41",
+      "projectTitle": "BMI calculator",
+      "projectCategory": "Console Application",
+      "projectIdea": "My project is a BMI (Body Mass Index) Calculator. It calculates a person's BMI using their weight and height. The user enters their weight in kilograms and height in meters, and the program calculates the BMI and shows whether the person is underweight, normal weight, overweight, or obese. The main purpose of this project is to help users understand their BMI easily.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T15:00:18.256Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T15:00:18.256Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T14:05:30.958Z",
+      "updatedAt": "2026-12-06T15:00:18.256Z"
+    },
+    {
+      "id": "pair-mxbsp0g7-iday5",
+      "student1Id": "stu-34",
+      "student2Id": "stu-17",
+      "submittedById": "stu-34",
+      "projectTitle": "Bank Management System in C++",
+      "projectCategory": "Console Application",
+      "projectIdea": "Our project is a console-based Bank Management System in C++ using PF concepts like variables, if-else, loops, arrays / struct, functions and file handling. Main features are: 1) Create New Account 2) Deposit Money 3) Withdraw Money 4) Check Balance 5) Search Account 6) View All Accounts 7) Update / Delete Account. All data will be saved in a file. Purpose is to manage bank accounts easily without paper work.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T12:08:01.513Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T12:08:01.513Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T12:05:51.401Z",
+      "updatedAt": "2026-12-06T12:08:01.513Z"
+    },
+    {
+      "id": "pair-mxbircsw-rnjsv",
+      "student1Id": "stu-20",
+      "student2Id": "stu-43",
+      "submittedById": "stu-20",
+      "projectTitle": "Unit & Currency Converter",
+      "projectCategory": "Console Application",
+      "projectIdea": "Our program will convert temperatures (Celsius/Fahrenheit), distances, or currencies using fixed rates, and then return the result to the user.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T12:08:47.818Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T12:08:47.818Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T07:27:44.555Z",
+      "updatedAt": "2026-12-06T12:08:47.818Z"
+    },
+    {
+      "id": "pair-mxbchxfn-8e6w5",
+      "student1Id": "stu-26",
+      "student2Id": "stu-04",
+      "submittedById": "stu-26",
+      "projectTitle": "Smart Parking Management System",
+      "projectCategory": "Console Application",
+      "projectIdea": "Description:\n\nA C++ based program designed to manage parking facilities efficiently. It allows users to register vehicles, check available parking spaces, manage vehicle entry and exit, calculate parking fees, and track occupied and available parking slots.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-06T04:54:30.010Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-06T04:54:30.010Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-06T04:32:27.047Z",
+      "updatedAt": "2026-12-06T04:54:30.010Z"
+    },
+    {
+      "id": "pair-mxamhntm-fz6sj",
+      "student1Id": "stu-25",
+      "student2Id": "stu-37",
+      "submittedById": "stu-25",
+      "projectTitle": "Library Management System",
+      "projectCategory": "Console Application",
+      "projectIdea": "The Library Management System is a C++-based project designed to manage the daily activities of a library. It allows users to add new books, search for books, issue books to students, return books, and view available books. The system also maintains basic student records and helps calculate late return fines. The main purpose of this project is to make library management easier, faster, and more organized.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-05T17:17:07.176Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-05T17:17:07.176Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-05T16:24:24.573Z",
+      "updatedAt": "2026-12-05T17:17:07.176Z"
+    },
+    {
+      "id": "pair-mxaij27l-7lqgb",
+      "student1Id": "stu-12",
+      "student2Id": "stu-09",
+      "submittedById": "stu-12",
+      "projectTitle": "Student Grading Management System",
+      "projectCategory": "Console Application",
+      "projectIdea": "It will allow users to enter student information and subject-wise marks, automatically calculate percentages and grades, generate result cards, and display class performance. It will help manage academic records in an easier and more organized way.",
+      "status": "approved",
+      "instructorFeedback": "Project idea approved. Proceed with implementation checkpoints.",
+      "reviewedAt": "2026-12-05T14:40:54.458Z",
+      "progressPercent": 25,
+      "progressNote": "",
+      "checkpointSubmissions": {
+        "chk-1": {
+          "completed": true,
+          "note": "Pair formed and project proposal submitted.",
+          "updatedAt": "2026-12-05T14:40:54.458Z",
+          "instructorVerified": true
+        }
+      },
+      "createdAt": "2026-12-05T14:33:31.408Z",
+      "updatedAt": "2026-12-05T14:40:54.458Z"
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "chk-1",
+      "title": "Pair Formation & Project Idea",
+      "description": "Form a group of two enrolled classmates and submit your semester project title and idea proposal for instructor approval.",
+      "dueDate": "2026-12-12",
+      "maxMarks": 10,
+      "order": 1,
+      "createdAt": "2026-12-05T09:31:35.643Z"
+    },
+    {
+      "id": "chk-2",
+      "title": "Algorithm Design & Flowchart",
+      "description": "Document core data structures, modular functions, input validation rules, and execution flow.",
+      "dueDate": "2026-12-20",
+      "maxMarks": 15,
+      "order": 2,
+      "createdAt": "2026-12-05T09:31:35.643Z"
+    },
+    {
+      "id": "chk-3",
+      "title": "Core Implementation & Testing",
+      "description": "Build working program modules with persistent file handling and verify edge cases.",
+      "dueDate": "2027-01-05",
+      "maxMarks": 35,
+      "order": 3,
+      "createdAt": "2026-12-05T09:31:35.643Z"
+    },
+    {
+      "id": "chk-4",
+      "title": "Final Evaluation & Viva",
+      "description": "Live project demonstration, code walkthrough, and final grading by the lab instructor.",
+      "dueDate": "2027-01-18",
+      "maxMarks": 40,
+      "order": 4,
+      "createdAt": "2026-12-05T09:31:35.643Z"
+    }
+  ]
+}

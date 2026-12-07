@@ -1,0 +1,6 @@
+{
+  "name": "ICT-Lab (C) Project & Pair Portal",
+  "description": "3-member group registration, HTML & CSS website proposal review, checkpoint tracking, and roster management portal for ICT-Lab (C).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
